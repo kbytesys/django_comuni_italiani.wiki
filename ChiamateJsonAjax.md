@@ -31,7 +31,7 @@ Direttamente dal file urls.py, ecco l'elenco delle chiamate per elencare comuni 
 Potete usare agilmente il reverse url nei template dato che per queste funzioni è disponibile sia la versione GET che POST, nulla vieta per le chiamate GET di utilizzare il reverse della versione post e aggiungere a mano il parametro richiesto. Le due righe in seguito, ad esempio, sono equivalenti
 
 ```javascript
-var url = "{% url citta_italiane:elenco_comuni_provincia_post %}" + 50;
+var url = "{% url citta_italiane:elenco_comuni_provincia_post %}" + "50" + "/";
 var url = "{% url citta_italiane:elenco_comuni_provincia 50 %}";
 ```
 
